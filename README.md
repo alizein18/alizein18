@@ -1,4 +1,5 @@
 👋 Who are you?
+
 I'm Ali — an innovator and award-winning Computer Engineering student (LAU, Class of 2028) building AI solutions for real-world problems, particularly around fragile infrastructure in Lebanon. I lead the LAU Engineering Club (115 members) and I'm a member of IEEE Women in Engineering.
 
 🏆 Recognition
@@ -19,6 +20,7 @@ Project Future Beirut 2035 — a coding curriculum turning middle schoolers into
 Exploring concepts like Warrini and Dawwi — AI/IoT systems for Lebanon's fragmented infrastructure
 
 🛠️ What tools do you use?
+
 Python, Groq API, Streamlit, sentence-transformers, Git/GitHub — with Anthropic and Microsoft certifications backing the fundamentals.
 
 📩 How to reach you?
