@@ -18,4 +18,5 @@ Exploring concepts like Warrini and Dawwi — AI/IoT systems for Lebanon's fragm
 Python, Groq API, Streamlit, sentence-transformers, Git/GitHub — with Anthropic and Microsoft certifications backing the fundamentals.
 
 📩 How to reach you?
-linkedin.com/in/ali-zein-01183b368 
+
+www.linkedin.com/in/ali-zein-01183b368  
