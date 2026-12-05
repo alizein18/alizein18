@@ -22,6 +22,7 @@ I build AI systems for real-world problems, especially around Lebanon's fragile 
 | 🔍 **[Trackr](https://github.com/alizein18/Trackr)** | Deployed LLM health agent that interviews users about their habits and finds patterns behind their symptoms. [Live demo →](https://trackr-yourhealthagent.streamlit.app) | Llama 3.3 70B · Groq · Streamlit |
 | 🎓 **[CampusXP FutureMe AI](https://github.com/alizein18/CampusXP-FutureMe-AI)** | AI academic future simulator: risk radar, rescue missions, peer matching and a talking FutureMe avatar, with a student reward economy. | React · Vite · Tailwind · Web Speech |
 | ✈️ **[SAFAR](https://github.com/alizein18/SAFAR-Middle-East-Travel-DB)** | Team project: a 17-relation BCNF MariaDB travel database with triggers, stored procedures and role-based security, plus a Python desktop app. 28/28 GUI tests passed. | MariaDB · SQL · Python |
+| 📅 **[Exam Scheduler](https://github.com/alizein18/Exam-Scheduler-Graph-Coloring)** | Team project: conflict-free university exam timetables using greedy graph coloring, with a native Windows GUI, 5 vertex orderings and an experiment showing that greedy coloring isn't always optimal. | C++17 · Win32 · CMake |
 
 ## 💼 Experience
 
